@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Pie Republic — Кафе в Ташкенте</title>
+    <link rel="stylesheet" href="../css/reservation-page.css">
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/main-page.css">
+    <link rel="stylesheet" href="../webfonts/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../images/favicon/favicon.ico">
+</head>
+<body>
+<header class="navbar" id="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <a href="main-page.html" class="logo-text">PIE REPUBLIC</a>
+            <span class="logo-sub">кафе</span>
+        </div>
+        <nav class="nav-links" id="nav-links">
+            <a href="main-page.html">ГЛАВНАЯ</a>
+            <a href="menu-page.html">МЕНЮ</a>
+            <a href="team.html">ГАЛЕРЕЯ</a>
+            <a href="contact-page.html">КОНТАКТЫ</a>
+        </nav>
+        <div class="nav-right">
+            <div class="nav-social">
+                <a href="https://www.instagram.com/pierepublicuz" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/Pierepublicuz" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://t.me/PieRepublicBot" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+            <a href="contact-page.html" class="book-btn">ЗАБРОНИРОВАТЬ</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+<section class="res-hero">
+    <img src="../images/menu-images/menu-main.jpg" alt="Бронирование" class="res-hero-bg">
+    <div class="res-hero-overlay"></div>
+    <div class="res-hero-content">
+        <h1>Бронирование</h1>
+        <p>ПОЗВОНИТЕ НАМ <a href="tel:+998951988877">+998 95 198 88 77</a> ИЛИ ЗАПОЛНИТЕ ФОРМУ НИЖЕ</p>
+    </div>
+</section>
+<section class="res-main">
+    <div class="res-container">
+        <div class="res-info-row">
+            <div class="res-info-left">
+                <h2>Бронирование доступно за 3 недели до даты визита.</h2>
+                <p>Мы принимаем от 1 до 20 гостей в нашем основном зале.</p>
+            </div>
+            <div class="res-info-right">
+                <div class="res-info-block">
+                    <p class="res-info-eyebrow">— ЧАСТНЫЕ МЕРОПРИЯТИЯ —</p>
+                    <p>Ищете идеальное место? Корпоративы, дни рождения, особые случаи — мы возьмём организацию на себя.</p>
+                </div>
+                <div class="res-info-block">
+                    <p class="res-info-eyebrow">— ЧАСЫ РАБОТЫ —</p>
+                    <p>Пн – Сб: 08:00 – 23:00</p>
+                    <p>Вс: 10:00 – 23:00</p>
+                </div>
+            </div>
+        </div>
+        <form id="reservation-form" class="res-form">
+            <div class="res-form-row">
+                <div class="res-form-group">
+                    <label>Имя *</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="res-form-group">
+                    <label>Email *</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="res-form-group">
+                    <label>Телефон *</label>
+                    <input type="tel" name="phone" required>
+                </div>
+            </div>
+            <div class="res-form-row">
+                <div class="res-form-group">
+                    <label>Дата *</label>
+                    <input type="date" name="date" required>
+                </div>
+                <div class="res-form-group">
+                    <label>Время *</label>
+                    <select name="time" required>
+                        <option value="">Выберите время</option>
+                        <option value="08:00">08:00</option>
+                        <option value="09:00">09:00</option>
+                        <option value="10:00">10:00</option>
+                        <option value="11:00">11:00</option>
+                        <option value="12:00">12:00</option>
+                        <option value="13:00">13:00</option>
+                        <option value="14:00">14:00</option>
+                        <option value="15:00">15:00</option>
+                        <option value="16:00">16:00</option>
+                        <option value="17:00">17:00</option>
+                        <option value="18:00">18:00</option>
+                        <option value="19:00">19:00</option>
+                        <option value="20:00">20:00</option>
+                        <option value="21:00">21:00</option>
+                        <option value="22:00">22:00</option>
+                    </select>
+                </div>
+                <div class="res-form-group">
+                    <label>Количество гостей *</label>
+                    <input type="number" name="seats" min="1" max="20" placeholder="1-20" required>
+                </div>
+            </div>
+                <div class="res-form-group full-width">
+                <label>Особые пожелания *</label>
+                <textarea name="message" rows="6" placeholder="Диетические ограничения, особые пожелания, повод для визита..."></textarea>
+            </div>
+            <div class="res-form-submit">
+                <button type="submit" class="teal-btn">ЗАБРОНИРОВАТЬ</button>
+            </div>
+        </form>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h3>PIE REPUBLIC</h3>
+            <p class="footer-italic">кафе</p>
+            <p>Свежая выпечка. Душевная атмосфера. Незабываемые моменты. Приходите и убедитесь сами.</p>
+        </div>
+        <div class="footer-col">
+            <h4>АДРЕС</h4>
+            <p>Шахрисабз 33-34</p>
+            <p>Ташкент, Узбекистан</p>
+            <br>
+            <p>Тел: <a href="tel:+998951988877">+998 95 198 88 77</a></p>
+            <p>Email: <a href="https://mail.google.com/mail/?view=cm&to=pierepublic@gmail.com" target="_blank">pierepublic@gmail.com</a></p>
+        </div>
+        <div class="footer-col">
+            <h4>ЧАСЫ РАБОТЫ</h4>
+            <p>Понедельник – Суббота</p>
+            <p>08:00 – 23:00</p>
+            <br>
+            <p>Воскресенье</p>
+            <p>10:00 – 23:00</p>
+        </div>
+        <div class="footer-col">
+            <h4>НАВИГАЦИЯ</h4>
+            <a href="main-page.html">Главная</a>
+            <a href="menu-page.html">Меню</a>
+            <a href="team.html">Галерея</a>
+            <a href="contact-page.html">Контакты</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 Pie Republic. Все права защищены.</p>
+        <div class="footer-social">
+            <a href="https://www.instagram.com/pierepublicuz" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/Pierepublicuz" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://t.me/PieRepublicBot" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+    </div>
+</footer>
+<button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="../js/script.js"></script>
+</body>
+</html>

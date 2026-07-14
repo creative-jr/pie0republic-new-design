@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Pie Republic — Кафе в Ташкенте</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/main-page.css">
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../webfonts/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../images/favicon/favicon.ico">
+</head>
+<body>
+<header class="navbar" id="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <a href="main-page.html" class="logo-text">PIE REPUBLIC</a>
+            <span class="logo-sub">кафе</span>
+        </div>
+        <nav class="nav-links" id="nav-links">
+            <a href="main-page.html" class="active">ГЛАВНАЯ</a>
+            <a href="menu-page.html">МЕНЮ</a>
+            <a href="team.html">КОМАНДА</a>
+            <a href="contact-page.html">КОНТАКТЫ</a>
+        </nav>
+        <div class="nav-right">
+            <div class="nav-social">
+                <a href="https://www.instagram.com/pierepublicuz" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/Pierepublicuz" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://t.me/PieRepublicBot" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+            <a href="reservation-page.html" class="book-btn">ЗАБРОНИРОВАТЬ</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+<section class="hero-slider" id="hero">
+    <div class="slide active">
+        <img src="../images/main-images/interior.jpg" alt="Slide 1">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+            <p class="slide-eyebrow">— ДОБРО ПОЖАЛОВАТЬ —</p>
+            <h1>Pie Republic</h1>
+            <p class="slide-sub">Свежая выпечка. Душевная атмосфера. Незабываемые моменты.</p>
+            <a href="contact-page.html" class="slide-btn">СВЯЗАТЬСЯ С НАМИ</a>
+        </div>
+    </div>
+    <div class="slide">
+        <img src="../images/main-images/outerior.jpg" alt="Slide 2">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+            <p class="slide-eyebrow">— НАШЕ КАФЕ —</p>
+            <h1>Уют и тепло</h1>
+            <p class="slide-sub">Место где время замедляется и каждый момент особенный.</p>
+            <a href="contact-page.html" class="slide-btn">СВЯЗАТЬСЯ С НАМИ</a>
+        </div>
+    </div>
+    <div class="slide">
+        <img src="../images/menu-images/menu-main.jpg" alt="Slide 3">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+            <p class="slide-eyebrow">— НАШЕ МЕНЮ —</p>
+            <h1>Вкус и качество</h1>
+            <p class="slide-sub">Блюда из лучших ингредиентов приготовленные с душой.</p>
+            <a href="menu-page.html" class="slide-btn">ПОСМОТРЕТЬ МЕНЮ</a>
+        </div>
+    </div>
+    <div class="slider-dots">
+        <span class="dot active" onclick="goToSlide(0)"></span>
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+</section>
+<section class="welcome-section">
+    <div class="welcome-img left">
+        <img src="../images/gallery/gallery1.jpg" alt="Welcome Left">
+    </div>
+    <div class="welcome-content">
+        <p class="eyebrow">— ДОБРО ПОЖАЛОВАТЬ —</p>
+        <h2>Кафе Pie Republic</h2>
+        <p>Pie Republic — это не просто кафе. Это место, где можно устроить лёгкий семейный завтрак, вкусный бранч с друзьями или просто найти уголок тишины с книгой и чашечкой кофе. Здесь ценят качество, атмосферу и душевность в каждом моменте.</p>
+        <a href="reservation-page.html" class="teal-btn">ЗАБРОНИРОВАТЬ</a>
+    </div>
+    <div class="welcome-img right">
+        <img src="../images/gallery/gallery2.jpg" alt="Welcome Right">
+    </div>
+</section>
+<section class="parallax-section" style="background-image: url('../images/menu-images/menu-main.jpg');">
+    <div class="parallax-overlay"></div>
+    <div class="parallax-content">
+        <p class="eyebrow-light">— ПРИХОДИТЕ И УБЕДИТЕСЬ —</p>
+        <h2>Мы создаём незабываемые впечатления</h2>
+    </div>
+</section>
+<section class="menu-preview-section">
+    <div class="menu-preview-container">
+        <p class="eyebrow">— ОТКРОЙТЕ ДЛЯ СЕБЯ —</p>
+        <h2>Наше меню</h2>
+        <p class="section-desc">Свежие ингредиенты, тщательно подобранные нашими поварами. Наслаждайтесь исключительным вкусом.</p>
+        <ul class="nav nav-tabs menu-tabs" id="menuTabs">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-pies">ПИРОГИ</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-soups">СУПЫ И САЛАТЫ</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-second">ВТОРЫЕ БЛЮДА</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-desserts">ДЕСЕРТЫ</button>
+            </li>
+        </ul>
+        <div class="tab-content" id="menuTabContent">
+            <div class="tab-pane fade show active" id="tab-pies">
+                <div class="menu-two-col">
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Хачапури по-аджарски</span>
+                                <span class="menu-desc">Хрустящее тесто, нежный сыр и яйцо</span>
+                            </div>
+                            <span class="menu-price">70 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">MEAT'N'PIE</span>
+                                <span class="menu-desc">Сочный пирог с мясной начинкой</span>
+                            </div>
+                            <span class="menu-price">62 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Пирог мясной</span>
+                                <span class="menu-desc">Классический мясной пирог</span>
+                            </div>
+                            <span class="menu-price">45 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Пирог мясной с картофелем</span>
+                                <span class="menu-desc">Мясо и картофель в тесте</span>
+                            </div>
+                            <span class="menu-price">40 000</span>
+                        </div>
+                    </div>
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Пирог с курицей и фетой</span>
+                                <span class="menu-desc">Курица, фета и шпинат</span>
+                            </div>
+                            <span class="menu-price">45 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Киш с курицей</span>
+                                <span class="menu-desc">Курица, ананас и кукуруза</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Киш с мясом</span>
+                                <span class="menu-desc">Мясо и кукуруза</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="tab-soups">
+                <div class="menu-two-col">
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Цезарь</span>
+                                <span class="menu-desc">Классический салат с курицей</span>
+                            </div>
+                            <span class="menu-price">75 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Греческий</span>
+                                <span class="menu-desc">Свежие овощи с фетой и оливками</span>
+                            </div>
+                            <span class="menu-price">75 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Крем-суп из брокколи</span>
+                                <span class="menu-desc">Нежный крем-суп</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                    </div>
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Салат с форелью и авокадо</span>
+                                <span class="menu-desc">Нежная форель с авокадо</span>
+                            </div>
+                            <span class="menu-price">115 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Том Ям</span>
+                                <span class="menu-desc">Острый тайский суп</span>
+                            </div>
+                            <span class="menu-price">75 000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="tab-second">
+                <div class="menu-two-col">
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Спагетти Карбонара</span>
+                                <span class="menu-desc">Классическая итальянская карбонара</span>
+                            </div>
+                            <span class="menu-price">75 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Паста Болоньезе</span>
+                                <span class="menu-desc">Паста с мясным соусом</span>
+                            </div>
+                            <span class="menu-price">70 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Шакшука</span>
+                                <span class="menu-desc">Яйца в томатном соусе</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                    </div>
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Сэндвич с лососем</span>
+                                <span class="menu-desc">Лосось с крем-чизом на тосте</span>
+                            </div>
+                            <span class="menu-price">85 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Сырники</span>
+                                <span class="menu-desc">Домашние сырники со сметаной</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="tab-desserts">
+                <div class="menu-two-col">
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Чизкейк Сан Себастьян</span>
+                                <span class="menu-desc">Нежный сливочный чизкейк</span>
+                            </div>
+                            <span class="menu-price">50 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Чизкейк с матчей</span>
+                                <span class="menu-desc">Чизкейк с японским чаем</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Вишнёвый чизкейк</span>
+                                <span class="menu-desc">Чизкейк с вишнёвым соусом</span>
+                            </div>
+                            <span class="menu-price">50 000</span>
+                        </div>
+                    </div>
+                    <div class="menu-col">
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Тирамису</span>
+                                <span class="menu-desc">Классический итальянский десерт</span>
+                            </div>
+                            <span class="menu-price">55 000</span>
+                        </div>
+                        <div class="menu-row">
+                            <div class="menu-row-left">
+                                <span class="menu-name">Медовик</span>
+                                <span class="menu-desc">Нежный медовый торт</span>
+                            </div>
+                            <span class="menu-price">45 000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-preview-cta">
+            <a href="menu-page.html" class="teal-btn">ПОЛНОЕ МЕНЮ</a>
+        </div>
+    </div>
+</section>
+<section class="parallax-section" style="background-image: url('../images/gallery/gallery3.jpg');">
+    <div class="parallax-overlay"></div>
+    <div class="parallax-content">
+        <p class="eyebrow-light">— СЕЙЧАС ОТКРЫТО —</p>
+        <h2>Завтраки, бранчи и особые вечера</h2>
+    </div>
+</section>
+<section class="about-section">
+    <div class="about-text-side">
+        <p class="eyebrow">— О НАС —</p>
+        <h2>Наша команда</h2>
+        <p>Каждое утро здесь начинается с аромата свежей выпечки, улыбок бариста и лёгкого света, пробивающегося сквозь большие окна. А вечерами — это тихий островок уюта, где время словно замедляется.</p>
+        <p>Если вы хотите почувствовать сочетание европейского шарма, узбекского гостеприимства и настоящего кулинарного тепла — Pie Republic ждёт вас с открытым сердцем.</p>
+        <a href="team.html" class="teal-btn">УЗНАТЬ БОЛЬШЕ</a>
+    </div>
+    <div class="about-images-side">
+        <img src="../images/team-images/team-background.jpg" alt="Team 1">
+        <img src="../images/team-images/chef.jpg" alt="Team 2">
+    </div>
+</section>
+<section class="testimonials-section" style="background-image: url('../images/menu-images/menu-main.jpg');">
+    <div class="testimonials-overlay"></div>
+    <div class="testimonials-container">
+        <p class="eyebrow-light">— ОТЗЫВЫ —</p>
+        <h2>Что говорят наши гости</h2>
+        <div class="testimonials-slider" id="testimonials-slider">
+            <div class="testimonial active">
+                <p class="testimonial-text">"Если нужно место вкусно позавтракать или пообедать — Pie Republic отличный вариант. Большой выбор позиций меню, всё очень вкусно. Хороший кофе."</p>
+                <hr class="testimonial-line">
+                <span class="testimonial-name">VLADIMIR MENIKO</span>
+                <span class="testimonial-title">Местный эксперт · 146 отзывов</span>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-text">"Интересный дизайн интерьера, приветливый персонал. Заказали сэндвич с лососем и крем-чиз — очень понравилось!"</p>
+                <hr class="testimonial-line">
+                <span class="testimonial-name">MEKHA N.</span>
+                <span class="testimonial-title">Местный эксперт · 18 отзывов</span>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-text">"Уютное место с отличной атмосферой. Пироги просто восхитительны — особенно рекомендую хачапури и чизкейк!"</p>
+                <hr class="testimonial-line">
+                <span class="testimonial-name">АЗИЗА Г.</span>
+                <span class="testimonial-title">Постоянный гость</span>
+            </div>
+        </div>
+        <div class="testimonial-dots">
+            <span class="t-dot active" onclick="goToTestimonial(0)"></span>
+            <span class="t-dot" onclick="goToTestimonial(1)"></span>
+            <span class="t-dot" onclick="goToTestimonial(2)"></span>
+        </div>
+    </div>
+</section>
+<section class="reservation-section">
+    <div class="reservation-container">
+        <p class="eyebrow">— КОНТАКТ —</p>
+        <h2>Забронировать стол</h2>
+        <div class="reservation-info">
+            <div class="res-info-col">
+                <p class="res-info-title">ДОСТАВКА</p>
+                <p>Доставляем по Ташкенту при минимальном заказе от 70 000 сум. Принимаем заказы через Telegram-бот ежедневно.</p>
+            </div>
+            <div class="res-info-col">
+                <p class="res-info-title">ОСОБЫЕ МЕРОПРИЯТИЯ</p>
+                <p>Организуем корпоративы, дни рождения и семейные праздники. Свяжитесь с нами заранее для бронирования.</p>
+            </div>
+        </div>
+        <form id="contact-form" class="reservation-form">
+            <div class="form-row-three">
+                <input type="text" name="name" placeholder="Имя" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="tel" name="phone" placeholder="Телефон" required>
+            </div>
+            <textarea name="message" placeholder="Ваше сообщение..." rows="5" required></textarea>
+            <button type="submit" class="teal-btn">ОТПРАВИТЬ</button>
+        </form>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h3>PIE REPUBLIC</h3>
+            <p class="footer-italic">кафе</p>
+            <p>Свежая выпечка. Душевная атмосфера. Незабываемые моменты. Приходите и убедитесь сами.</p>
+        </div>
+        <div class="footer-col">
+            <h4>АДРЕС</h4>
+            <p>Шахрисабз 33-34</p>
+            <p>Ташкент, Узбекистан</p>
+            <br>
+            <p>Тел: <a href="tel:+998951988877">+998 95 198 88 77</a></p>
+            <p>Email: <a href="https://mail.google.com/mail/?view=cm&to=pierepublic@gmail.com" target="_blank">pierepublic@gmail.com</a></p>
+        </div>
+        <div class="footer-col">
+            <h4>ЧАСЫ РАБОТЫ</h4>
+            <p>Понедельник – Суббота</p>
+            <p>08:00 – 23:00</p>
+            <br>
+            <p>Воскресенье</p>
+            <p>10:00 – 23:00</p>
+        </div>
+        <div class="footer-col">
+            <h4>НАВИГАЦИЯ</h4>
+            <a href="main-page.html">Главная</a>
+            <a href="menu-page.html">Меню</a>
+            <a href="team.html">Команда</a>
+            <a href="contact-page.html">Контакты</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 Pie Republic. Все права защищены.</p>
+        <div class="footer-social">
+            <a href="https://www.instagram.com/pierepublicuz" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/Pierepublicuz" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://t.me/PieRepublicBot" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+    </div>
+</footer>
+<button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="../js/bootstrap.bundle.min.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>
